@@ -75,7 +75,7 @@ Valeur si directive absente: 1000000
 
 - **Error_page**
 `error_page [error_num] [...] [page]`
-Stocké dans une `map<string, string>`
+Stocké dans une `map<int, string>`
 Définit la page à envoyer pour la ou les erreurs correspondantes
 Valeur si directive absente: empty()
 
